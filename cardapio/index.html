@@ -173,7 +173,7 @@ footer a{color:var(--ouro)}
   <p style="margin-top:6px">Sáb e feriados 10h–17h · Dom 8h–17h · Sem couvert artístico</p>
   <p style="margin-top:10px"><a href="https://www.bosqueestradaparque.com.br/#fds">Agenda de shows</a> · <a href="https://wa.me/5511947509910" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://www.instagram.com/bosqueestradaparque/" target="_blank" rel="noopener">Instagram</a></p>
   <p style="margin-top:10px;opacity:.6" id="upd"></p>
-<p class="legal" style="margin-top:14px;font-size:12px;opacity:.7;line-height:1.6">© 2026 Bosque Estrada Parque Ltda. · CNPJ 61.262.938/0001-74 · Todos os direitos reservados.<br>Rod. Estrada Parque dos Romeiros, Km 94 · Itu/SP · CEP 13301-331 · <a href="/politicas/">Políticas, cancelamento e privacidade</a></p>
+<p class="legal" style="margin-top:14px;font-size:12px;opacity:.7;line-height:1.6">© 2025–<span class="ano">2026</span> Bosque Estrada Parque Ltda. · CNPJ 61.262.938/0001-74 · Todos os direitos reservados.<br>Rod. Rota SP-312 · Estrada Parque dos Romeiros, Km 94 · Itu/SP · CEP 13301-331 · <a href="/politicas/">Políticas, cancelamento e privacidade</a></p>
 </div></footer>
 
 <div class="sheet" id="sheet" aria-hidden="true"><div class="panel" role="dialog" aria-modal="true" id="panel"></div></div>
@@ -299,5 +299,5 @@ const vivo=Promise.all([buscaVivo(),local.catch(()=>0)]).then(([d])=>aplicaBase(
 setInterval(()=>{if(!document.hidden)buscaVivo().then(aplicaBase).catch(()=>{})},60000); // página aberta: confere de novo a cada 1 min
 Promise.any([local,vivo]).catch(()=>{document.getElementById("menu").innerHTML='<p class="empty">Não foi possível carregar o cardápio agora. Tente novamente em instantes.</p>'});
 </script>
-</body>
+<script>document.querySelectorAll(".ano").forEach(e=>e.textContent=new Date().getFullYear())</script></body>
 </html>

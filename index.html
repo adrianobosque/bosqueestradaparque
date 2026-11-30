@@ -489,7 +489,7 @@ footer a{margin:0 8px}
   <p>Bosque Estrada Parque · Rota SP-312, Km 94 · Estrada Parque dos Romeiros · Itu/SP</p>
   <div class="soc foot-soc"><a href="https://www.instagram.com/bosqueestradaparque/?utm_source=site" target="_blank" rel="noopener" data-ev="instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>Instagram</span></a><a href="https://www.facebook.com/share/1EH24jr9qg/" target="_blank" rel="noopener" data-ev="facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.4H7.6V14h2.8v8z"/></svg><span>Facebook</span></a><a href="https://www.tiktok.com/@bosque.estrada.pa" target="_blank" rel="noopener" data-ev="tiktok" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9a7.3 7.3 0 0 0 4.3 1.4V7.3a4.3 4.3 0 0 1-3.2-1.5z"/></svg><span>TikTok</span></a><a href="https://www.youtube.com/channel/UCt4hiMCiFigPsZV6q_hJ8zg" target="_blank" rel="noopener" data-ev="youtube" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9L15.3 12z"/></svg><span>YouTube</span></a></div>
   <p style="margin-top:8px"><a href="https://wa.me/5511947509910" target="_blank" rel="noopener">WhatsApp</a>·<a href="mailto:contato@bosqueestradaparque.com.br">E-mail</a>·<a href="/cardapio/?utm_source=site&utm_medium=rodape">Cardápio</a></p>
-<p class="legal" style="margin-top:14px;font-size:12px;opacity:.7;line-height:1.6">© 2026 Bosque Estrada Parque Ltda. · CNPJ 61.262.938/0001-74 · Todos os direitos reservados.<br>Rod. Estrada Parque dos Romeiros, Km 94 · Itu/SP · CEP 13301-331 · <a href="/politicas/">Políticas, cancelamento e privacidade</a></p>
+<p class="legal" style="margin-top:14px;font-size:12px;opacity:.7;line-height:1.6">© 2025–<span class="ano">2026</span> Bosque Estrada Parque Ltda. · CNPJ 61.262.938/0001-74 · Todos os direitos reservados.<br>Rod. Rota SP-312 · Estrada Parque dos Romeiros, Km 94 · Itu/SP · CEP 13301-331 · <a href="/politicas/">Políticas, cancelamento e privacidade</a></p>
 </div></footer>
 
 <a class="wx-fab" id="wx-fab" href="#clima" hidden aria-label="Clima agora no Bosque"></a>
@@ -685,5 +685,5 @@ Promise.all([
   render("todos");
 });
 </script>
-</body>
+<script>document.querySelectorAll(".ano").forEach(e=>e.textContent=new Date().getFullYear())</script></body>
 </html>

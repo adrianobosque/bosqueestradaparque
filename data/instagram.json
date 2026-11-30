@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:16:36.094630+00:00",
+ "updated": "2026-11-30T03:33:44.410676+00:00",
  "agenda": {
   "mes": "Dezembro",
   "cartaz": "data/img/18094237751234927.jpg",
@@ -52,31 +52,53 @@
   ]
  },
  "semana": {
-  "post": "https://www.instagram.com/p/DgD6xktEbxg/",
-  "publicado": "2026-11-22T22:50:37+0000",
+  "post": "https://www.instagram.com/p/DgWVu3JkbTl/",
+  "publicado": "2026-11-30T02:32:30+0000",
   "itens": [
    {
-    "data": "28/11",
-    "artista": "Leo Basilio",
+    "data": "05/12",
+    "artista": "Phil Aygah",
     "show": "12h30",
     "cafe": "10h",
-    "foto": "data/img/18654287611044009_1.jpg"
+    "foto": "data/img/18082028573756639_1.jpg"
    },
    {
-    "data": "29/11",
-    "artista": "Geraldo Barba Blue",
+    "data": "06/12",
+    "artista": "Duo Aragramma",
     "show": "13h",
     "cafe": "8h",
-    "foto": "data/img/18654287611044009_2.jpg"
+    "foto": "data/img/18082028573756639_2.jpg"
    }
   ]
  },
  "perfil": {
   "seguidores": 44461,
-  "posts": 633,
-  "views": 7586531
+  "posts": 635,
+  "views": 7587539
  },
  "posts": [
+  {
+   "id": "18082028573756639",
+   "categoria": "musica",
+   "data_evento": "06/12",
+   "horario": "10h",
+   "titulo": "📅 05–06/12 · Abrindo dezembro com música ao vivo",
+   "legenda": "📅 05–06/12 · Abrindo dezembro com música ao vivo\n\n🗓 Sáb 05 · Phil Aygah — café 10h, almoço 12h, show 12h30\n\n🗓 Dom 06 · Duo Aragramma — café 8h, almoço 12h, show 13h\n\n📍 Km 94 · Rota SP-312 · Itu/SP\n\nSem reserva · pet friendly · sem couvert\n\n⚠️ Em caso de chuva, o show pode ser cancelado sem aviso prévio.\n\nManda pra quem vai pegar a estrada com você. Link na bio.",
+   "imagem": "data/img/18082028573756639.jpg",
+   "permalink": "https://www.instagram.com/p/DgWVu3JkbTl/",
+   "publicado": "2026-11-30T02:32:30+0000"
+  },
+  {
+   "id": "17973278840963187",
+   "categoria": "musica",
+   "data_evento": "05/12",
+   "horario": null,
+   "titulo": "Obrigado, estrada! 🎸",
+   "legenda": "Obrigado, estrada! 🎸\n\nTeve chuva, teve blues — e teve gente que pegou a estrada mesmo assim. Valeu, Geraldo Barba Blue, e valeu a cada um que veio fechar novembro com a gente no km 94.\n\nSábado 05/12 tem Phil Aygah, e domingo 06/12, Duo Aragramma. Link na bio.\n\n📍 Km 94 · Rota SP-312 · Itu/SP",
+   "imagem": "data/img/17973278840963187.jpg",
+   "permalink": "https://www.instagram.com/reel/DgWVUHdx2o_/",
+   "publicado": "2026-11-30T02:29:21+0000"
+  },
   {
    "id": "18086625107377639",
    "categoria": "musica",
@@ -373,28 +395,6 @@
    "imagem": "data/img/17972048292193647.jpg",
    "permalink": "https://www.instagram.com/reel/DezTBaJRh6y/",
    "publicado": "2026-10-22T15:25:27+0000"
-  },
-  {
-   "id": "17992146621062410",
-   "categoria": "musica",
-   "data_evento": "02/11",
-   "horario": "13h",
-   "titulo": "🏍️🔥 NOVEMBRO CHEGANDO COM MUITA MÚSICA, ESTRADA E BONS ENCONTROS! 🌲🎸",
-   "legenda": "🏍️🔥 NOVEMBRO CHEGANDO COM MUITA MÚSICA, ESTRADA E BONS ENCONTROS! 🌲🎸\n\nTem feriado, tem final de semana prolongado e tem muita música boa esperando por você no Bosque!\n\nPrepare o roteiro, chame os amigos e venha viver o melhor da estrada com comida de verdade, natureza e aquela energia que só o Bosque tem! 🤘\n\n🎶 CONFIRA NOSSA PROGRAMAÇÃO DE NOVEMBRO:\n\n🔥 01 e 02/11 | Feriado de Finados\n• Dom 01/11 — ",
-   "imagem": "data/img/17992146621062410.jpg",
-   "permalink": "https://www.instagram.com/p/DeuKZG3x3DV/",
-   "publicado": "2026-10-20T15:35:31+0000"
-  },
-  {
-   "id": "18123049153924049",
-   "categoria": "musica",
-   "data_evento": "31/10",
-   "horario": "12h30",
-   "titulo": "🔥🏍️ FERIADÃO PROLONGADO NO BOSQUE! 3 DIAS DE MÚSICA, ESTRADA E BONS MOMENTOS! 🌲🎸",
-   "legenda": "🔥🏍️ FERIADÃO PROLONGADO NO BOSQUE! 3 DIAS DE MÚSICA, ESTRADA E BONS MOMENTOS! 🌲🎸\n\nOutubro se despede e novembro chega daquele jeito que a gente gosta: rock’n’roll, comida de verdade, natureza e muita gente boa reunida no KM 94!\n\nNo Bosque tem programação especial nos três dias! 🤘\n\n🎸 SÁBADO • 31/10\n🔥 Rafa LeBeats\n🎶 Show a partir das 12h30\n☕ Café Western Texano a partir das 10h\n\n🎻 DOMINGO • 01/11\n🔥 ",
-   "imagem": "data/img/18123049153924049.jpg",
-   "permalink": "https://www.instagram.com/p/DeuCpCxxNgV/",
-   "publicado": "2026-10-20T14:27:35+0000"
   }
  ]
 }

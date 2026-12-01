@@ -138,6 +138,15 @@ footer{padding:34px 0 50px;text-align:center;font-size:13px;opacity:.85;border-t
 footer a{color:var(--ouro)}
 .empty{padding:30px 0;text-align:center;opacity:.7}
 </style>
+<style>
+.fp{display:none!important}.fp.on{display:flex!important}.fp{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:12px;padding:10px 22px 10px 12px;border-radius:999px;text-decoration:none;color:#1D2412;background:linear-gradient(180deg,#F2A93B,#E18404);box-shadow:0 10px 30px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.35);font-family:Overpass,system-ui,sans-serif;white-space:nowrap;animation:fpIn .5s .3s both;-webkit-tap-highlight-color:transparent}
+.fp:active{transform:translateX(-50%) scale(.97)}
+.fp i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:rgba(29,36,18,.14)}
+.fp b{display:block;font-size:17px;font-weight:900;letter-spacing:.01em;line-height:1.1}
+.fp small{display:block;font-size:11.5px;font-weight:700;opacity:.75;line-height:1.2}
+@keyframes fpIn{from{opacity:0;transform:translate(-50%,24px)}to{opacity:1;transform:translate(-50%,0)}}
+body{padding-bottom:96px}
+</style>
 </head>
 <body>
 
@@ -155,11 +164,11 @@ footer a{color:var(--ouro)}
   <details class="how" id="how" open>
     <summary><b>🛎️</b>Como pedir no Bosque</summary>
     <ol class="steps">
-      <li><span><strong>Escolha no totem de autoatendimento.</strong> Navegue pelo cardápio, monte seu pedido com os opcionais e informe o número da sua mesa.</span></li>
-      <li><span><strong>Pague no próprio totem.</strong> O pagamento é feito na hora, no próprio totem.</span></li>
-      <li><span><strong>Guarde seu código.</strong> Você recebe um código de <span class="code">5 dígitos</span> que identifica o seu pedido.</span></li>
-      <li><span><strong>Acompanhe na TV.</strong> Seu código aparece em <em>Preparando</em> e muda para <strong>Pronto</strong> quando estiver tudo certo.</span></li>
-      <li><span><strong>Retire no balcão.</strong> Quando o código aparecer como pronto, é só ir ao balcão e mostrar o código. 🤠</span></li>
+      <li><span><strong>Toque em Fazer pedido.</strong> Monte seu pedido com os opcionais e informe a mesa onde está (ou escolha retirar no balcão). Mudou de mesa? Sem problema, é só ir buscar no balcão.</span></li>
+      <li><span><strong>Pague pelo celular.</strong> Pix ou cartão de crédito, sem fila. Se preferir, pague no caixa (débito, vale ou dinheiro).</span></li>
+      <li><span><strong>Guarde sua senha.</strong> Você recebe uma senha de <span class="code">5 dígitos</span> e acompanha o pedido pelo celular.</span></li>
+      <li><span><strong>Acompanhe na TV.</strong> Sua senha aparece em <em>Preparando</em> e muda para <strong>Pronto</strong>. Avisamos também no seu celular.</span></li>
+      <li><span><strong>Retire no balcão.</strong> Quando ficar pronto, é só ir ao balcão e mostrar a senha. 🤠</span></li>
     </ol>
   </details>
 
@@ -299,5 +308,10 @@ const vivo=Promise.all([buscaVivo(),local.catch(()=>0)]).then(([d])=>aplicaBase(
 setInterval(()=>{if(!document.hidden)buscaVivo().then(aplicaBase).catch(()=>{})},60000); // página aberta: confere de novo a cada 1 min
 Promise.any([local,vivo]).catch(()=>{document.getElementById("menu").innerHTML='<p class="empty">Não foi possível carregar o cardápio agora. Tente novamente em instantes.</p>'});
 </script>
+<a class="fp" href="https://pedido.bosqueestradaparque.com.br" aria-label="Fazer pedido pelo celular"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D2412" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></i><span><b>Fazer pedido</b><small>Pague pelo celular · sem fila</small></span></a>
+<script>(function(){ // botão "Fazer pedido" só no horário de funcionamento (sáb e feriados 10h–17h · dom 8h–17h); quem manda é o sistema de pedidos
+var b=document.querySelector(".fp");function loc(){var d=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Sao_Paulo"})),h=d.getHours()+d.getMinutes()/60,w=d.getDay();return w===6?h>=10&&h<17:w===0?h>=8&&h<17:false}
+function ver(){fetch("https://pedido.bosqueestradaparque.com.br/api/p/aberto",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){b.classList.toggle("on",!!j.online)}).catch(function(){b.classList.toggle("on",loc())})}
+ver();setInterval(ver,120000)})()</script>
 <script>document.querySelectorAll(".ano").forEach(e=>e.textContent=new Date().getFullYear())</script></body>
 </html>

@@ -307,7 +307,7 @@ const local=pega("../data/menu.json?"+Date.now(),8000).then(aplicaBase);
 const MENU="https://cardapio-api.bosqueestradaparque.com.br/",MENU2="https://admin.bosqueestradaparque.com.br/api/publico/vivo";
 const buscaVivo=()=>pega(MENU2+"?"+Date.now(),8000).catch(()=>pega(MENU+"?"+Date.now(),7000)).catch(()=>pega(LIVE+"?"+Date.now(),10000)); // 1º o cardápio do nosso sistema
 const vivo=Promise.all([buscaVivo(),local.catch(()=>0)]).then(([d])=>aplicaBase(d));
-setInterval(()=>{if(!document.hidden)buscaVivo().then(aplicaBase).catch(()=>{})},60000); // página aberta: confere de novo a cada 1 min
+setInterval(()=>{if(!document.hidden)buscaVivo().then(aplicaBase).catch(()=>{})},15000); // página aberta: confere de novo a cada 15 s
 Promise.any([local,vivo]).catch(()=>{document.getElementById("menu").innerHTML='<p class="empty">Não foi possível carregar o cardápio agora. Tente novamente em instantes.</p>'});
 </script>
 <a class="fp" href="https://pedido.bosqueestradaparque.com.br" aria-label="Fazer pedido pelo celular"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D2412" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></i><span><b>Fazer pedido</b><small>Pague pelo celular · sem fila</small></span></a>

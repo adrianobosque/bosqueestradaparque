@@ -1,4 +1,4 @@
-name: Cardápio rápido (Zig)
+name: Cardápio rápido (sistema próprio)
 
 on:
   schedule:
@@ -18,19 +18,15 @@ jobs:
     timeout-minutes: 3
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: python scripts/sync_instagram.py cardapio
-        env:
-          ZIG_TOKEN: ${{ secrets.ZIG_TOKEN }}
-          ZIG_LOJA: ${{ secrets.ZIG_LOJA }}
-          ZIG_MENU: ${{ vars.ZIG_MENU }}
+      - name: Cópia do cardápio do nosso sistema (plano B do site)
+        run: |
+          curl -fsS --max-time 20 "https://admin.bosqueestradaparque.com.br/api/publico/vivo" -o /tmp/menu.json
+          python3 -c "import json;d=json.load(open('/tmp/menu.json'));assert d.get('cats'),'vazio';json.dump(d,open('data/menu.json','w'),ensure_ascii=False)"
       - run: |
           git config user.name "bosque-bot"
           git config user.email "bot@bosqueestradaparque.com.br"
           git add data/menu.json
           git diff --cached --quiet && exit 0
-          git commit -m "Atualiza cardápio da Zig"
+          git commit -m "Atualiza cópia do cardápio"
           for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
           exit 1

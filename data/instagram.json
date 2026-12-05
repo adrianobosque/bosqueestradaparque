@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:56:51.208941+00:00",
+ "updated": "2026-12-05T02:52:26.122865+00:00",
  "agenda": {
   "mes": "Dezembro",
   "cartaz": "data/img/18094237751234927.jpg",
@@ -73,10 +73,43 @@
  },
  "perfil": {
   "seguidores": 44428,
-  "posts": 634,
-  "views": 7599441
+  "posts": 637,
+  "views": 7599968
  },
  "posts": [
+  {
+   "id": "18004814463002239",
+   "categoria": "eventos",
+   "data_evento": null,
+   "horario": null,
+   "titulo": "Agora no Bosque você pede na mesa 🤠",
+   "legenda": "Agora no Bosque você pede na mesa 🤠\n\nAponta a câmera no QR, escolhe, paga no Pix ou no cartão e pronto: a gente te chama na TV e no celular quando ficar pronto. Sem fila, mais tempo pra curtir a estrada.\n\n📍 Km 94 · Estrada Parque dos Romeiros · sáb, dom e feriados\n\nMarca aqui quem vai com você no fim de semana 👇",
+   "imagem": "data/img/18004814463002239.jpg",
+   "permalink": "https://www.instagram.com/p/DgjLLKbBgvv/",
+   "publicado": "2026-12-05T02:10:42+0000"
+  },
+  {
+   "id": "18107248922352553",
+   "categoria": "eventos",
+   "data_evento": null,
+   "horario": null,
+   "titulo": "Agora no Bosque você pede na mesa 🤠",
+   "legenda": "Agora no Bosque você pede na mesa 🤠\n\nAponta a câmera no QR, escolhe, paga no Pix ou no cartão e pronto: a gente te chama na TV e no celular quando ficar pronto. Sem fila, mais tempo pra curtir a estrada.\n\n📍 Km 94 · Estrada Parque dos Romeiros · sáb, dom e feriados\n\nMarca aqui quem vai com você no fim de semana 👇",
+   "imagem": "data/img/18107248922352553.jpg",
+   "permalink": "https://www.instagram.com/p/DgjLDqukZsi/",
+   "publicado": "2026-12-05T02:09:21+0000"
+  },
+  {
+   "id": "18131841824475841",
+   "categoria": "eventos",
+   "data_evento": null,
+   "horario": null,
+   "titulo": "Agora no Bosque você pede na mesa 🤠",
+   "legenda": "Agora no Bosque você pede na mesa 🤠\n\nAponta a câmera no QR, escolhe, paga no Pix ou no cartão e pronto: a gente te chama na TV e no celular quando ficar pronto. Sem fila, mais tempo pra curtir a estrada.\n\n📍 Km 94 · Estrada Parque dos Romeiros · sáb, dom e feriados\n\nMarca aqui quem vai com você no fim de semana 👇",
+   "imagem": "data/img/18131841824475841.jpg",
+   "permalink": "https://www.instagram.com/reel/DgjKvDIR3C4/",
+   "publicado": "2026-12-05T02:07:03+0000"
+  },
   {
    "id": "18082028573756639",
    "categoria": "musica",
@@ -362,39 +395,6 @@
    "imagem": "data/img/18454122910193301.jpg",
    "permalink": "https://www.instagram.com/reel/DfLIt6GSE4B/",
    "publicado": "2026-10-31T21:38:58+0000"
-  },
-  {
-   "id": "17957434443276505",
-   "categoria": "musica",
-   "data_evento": null,
-   "horario": null,
-   "titulo": "Showzão do Rafa no nosso almoço de sábado p fecha outubro!!",
-   "legenda": "Showzão do Rafa no nosso almoço de sábado p fecha outubro!!",
-   "imagem": "data/img/17957434443276505.jpg",
-   "permalink": "https://www.instagram.com/reel/DfLIirVyVEn/",
-   "publicado": "2026-10-31T21:38:03+0000"
-  },
-  {
-   "id": "17924999142442162",
-   "categoria": "novidades",
-   "data_evento": null,
-   "horario": null,
-   "titulo": "🏆 O BOSQUE ESTÁ ENTRE OS 10 MELHORES RESTAURANTES DE ITU!",
-   "legenda": "🏆 O BOSQUE ESTÁ ENTRE OS 10 MELHORES RESTAURANTES DE ITU!\n\nRecebemos o reconhecimento Restaurant Guru 2026 e estamos entre os 10 primeiros colocados no ranking de restaurantes de Itu!\n\nEssa conquista tem um significado especial: ela nasce das avaliações de quem viveu a experiência do Bosque. ❤️\n\nA cada família, motociclista, amigo e visitante que escolheu pegar a estrada para nos conhecer, nosso m",
-   "imagem": "data/img/17924999142442162.jpg",
-   "permalink": "https://www.instagram.com/p/DfH-j7sxwEq/",
-   "publicado": "2026-10-30T16:10:47+0000"
-  },
-  {
-   "id": "17972048292193647",
-   "categoria": "novidades",
-   "data_evento": null,
-   "horario": null,
-   "titulo": "O Rafa toca 🎻 desde pequenininho 🤣🤣🤣🤣 parece facil brunovalentte",
-   "legenda": "O Rafa toca 🎻 desde pequenininho 🤣🤣🤣🤣 parece facil brunovalentte",
-   "imagem": "data/img/17972048292193647.jpg",
-   "permalink": "https://www.instagram.com/reel/DezTBaJRh6y/",
-   "publicado": "2026-10-22T15:25:27+0000"
   }
  ]
 }

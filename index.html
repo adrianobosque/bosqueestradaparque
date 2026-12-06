@@ -685,5 +685,9 @@ Promise.all([
   render("todos");
 });
 </script>
-<script>document.querySelectorAll(".ano").forEach(e=>e.textContent=new Date().getFullYear())</script></body>
+<script>document.querySelectorAll(".ano").forEach(e=>e.textContent=new Date().getFullYear())</script><!-- Botão Eventos: só aparece quando há evento aberto ao público (ligado no Dash) e some sozinho depois do evento -->
+<script>
+(function(){fetch("https://pedido.bosqueestradaparque.com.br/api/e/lista").then(function(r){return r.json()}).then(function(d){var L=(d&&d.eventos)||[];if(!L.length)return;var u=L.length===1?"https://pedido.bosqueestradaparque.com.br/e/"+L[0].slug:"https://pedido.bosqueestradaparque.com.br/eventos",a=document.createElement("a");a.href=u;a.textContent="🎟️ Eventos";a.setAttribute("data-ev","eventos");a.style.cssText="font-weight:800;color:#E18404";var n=document.querySelector("#nav .links");if(n)n.insertBefore(a,n.firstChild)}).catch(function(){})})();
+</script>
+</body>
 </html>

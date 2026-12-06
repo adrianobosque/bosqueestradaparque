@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:38:44.721028+00:00",
+ "updated": "2026-12-06T22:38:00.731813+00:00",
  "agenda": {
   "mes": "Dezembro",
   "cartaz": "data/img/18094237751234927.jpg",
@@ -52,31 +52,53 @@
   ]
  },
  "semana": {
-  "post": "https://www.instagram.com/p/DgWVu3JkbTl/",
-  "publicado": "2026-11-30T02:32:30+0000",
+  "post": "https://www.instagram.com/p/Dgn5rySEbJe/",
+  "publicado": "2026-12-06T22:13:44+0000",
   "itens": [
    {
-    "data": "05/12",
-    "artista": "Phil Aygah",
+    "data": "12/12",
+    "artista": "Gu Salvator",
     "show": "12h30",
     "cafe": "10h",
-    "foto": "data/img/18082028573756639_1.jpg"
+    "foto": "data/img/18091096181307456_1.jpg"
    },
    {
-    "data": "06/12",
-    "artista": "Duo Aragramma",
+    "data": "13/12",
+    "artista": "Rafa LeBeats",
     "show": "13h",
     "cafe": "8h",
-    "foto": "data/img/18082028573756639_2.jpg"
+    "foto": "data/img/18091096181307456_2.jpg"
    }
   ]
  },
  "perfil": {
-  "seguidores": 44408,
-  "posts": 638,
+  "seguidores": 44406,
+  "posts": 640,
   "views": 7603752
  },
  "posts": [
+  {
+   "id": "18091096181307456",
+   "categoria": "musica",
+   "data_evento": "13/12",
+   "horario": "10h",
+   "titulo": "📅 12–13/12 · Bora pegar a estrada",
+   "legenda": "📅 12–13/12 · Bora pegar a estrada\n\n🗓 Sáb 12 · Gu Salvator — café 10h, almoço 12h, show 12h30\n\n🗓 Dom 13 · Rafa LeBeats — café 8h, almoço 12h, show 13h\n\n📍 Km 94 · Rota SP-312 · Itu/SP\n\nSem reserva · pet friendly · sem couvert\n\n⚠️ Em caso de chuva, o show pode ser cancelado sem aviso prévio.\n\nManda pra quem vai pegar a estrada com você. Link na bio.",
+   "imagem": "data/img/18091096181307456.jpg",
+   "permalink": "https://www.instagram.com/p/Dgn5rySEbJe/",
+   "publicado": "2026-12-06T22:13:44+0000"
+  },
+  {
+   "id": "18133513348852943",
+   "categoria": "novidades",
+   "data_evento": "12/12",
+   "horario": null,
+   "titulo": "Choveu o fim de semana inteiro. 🌧️",
+   "legenda": "Choveu o fim de semana inteiro. 🌧️\n\nE mesmo assim teve gente que pegou a estrada, sentou com a gente debaixo da coberta e fez o fim de semana valer. \n\nA cada um que veio: obrigado de verdade. Vocês são o motivo do Bosque existir.\n\nAgora é com o resto de vocês 😄 Sábado 12/12 tem Gu Salvator e domingo 13/12, Rafa LeBeats. Bora compensar?\n\n📍 Km 94 · Rota SP-312 · Itu/SP",
+   "imagem": "data/img/18133513348852943.jpg",
+   "permalink": "https://www.instagram.com/reel/Dgn5UmAxdgx/",
+   "publicado": "2026-12-06T22:11:25+0000"
+  },
   {
    "id": "18004814463002239",
    "categoria": "eventos",
@@ -373,28 +395,6 @@
    "imagem": "data/img/18032436515685928.jpg",
    "permalink": "https://www.instagram.com/reel/DfNlsLXyLvu/",
    "publicado": "2026-11-01T20:34:12+0000"
-  },
-  {
-   "id": "18089908877282179",
-   "categoria": "novidades",
-   "data_evento": null,
-   "horario": null,
-   "titulo": "🏆 O Bosque Estrada Parque está entre os TOP 10 restaurantes de Itu pelo Restaurant Guru 20",
-   "legenda": "🏆 O Bosque Estrada Parque está entre os TOP 10 restaurantes de Itu pelo Restaurant Guru 2026!\n\nE o mais especial: esse reconhecimento vem das avaliações de vocês! ❤️\n\nNosso muito obrigado a cada visitante que acredita no Bosque e faz parte dessa história!\n\n🌲 O destino de quem vive a estrada! 🏍️🤠✌🏻",
-   "imagem": "data/img/18089908877282179.jpg",
-   "permalink": "https://www.instagram.com/reel/DfM1lS-RJiW/",
-   "publicado": "2026-11-01T13:27:59+0000"
-  },
-  {
-   "id": "18454122910193301",
-   "categoria": "novidades",
-   "data_evento": null,
-   "horario": null,
-   "titulo": "Elvis é o Rei 👑",
-   "legenda": "Elvis é o Rei 👑",
-   "imagem": "data/img/18454122910193301.jpg",
-   "permalink": "https://www.instagram.com/reel/DfLIt6GSE4B/",
-   "publicado": "2026-10-31T21:38:58+0000"
   }
  ]
 }

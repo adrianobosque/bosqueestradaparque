@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:51:22.128318+00:00",
+ "updated": "2026-12-08T21:46:29.426593+00:00",
  "agenda": {
   "mes": "Dezembro",
   "cartaz": "data/img/18094237751234927.jpg",
@@ -73,10 +73,21 @@
  },
  "perfil": {
   "seguidores": 44389,
-  "posts": 640,
+  "posts": 641,
   "views": 7630445
  },
  "posts": [
+  {
+   "id": "17897893587685439",
+   "categoria": "novidades",
+   "data_evento": null,
+   "horario": null,
+   "titulo": "Que mais vamos curtir o super gusalvator no Bosque?! 🤠✌🏻",
+   "legenda": "Que mais vamos curtir o super gusalvator no Bosque?! 🤠✌🏻",
+   "imagem": "data/img/17897893587685439.jpg",
+   "permalink": "https://www.instagram.com/reel/Dgs_PNhRinw/",
+   "publicado": "2026-12-08T21:39:19+0000"
+  },
   {
    "id": "18091096181307456",
    "categoria": "musica",
@@ -384,17 +395,6 @@
    "imagem": "data/img/17970083373198811.jpg",
    "permalink": "https://www.instagram.com/reel/DfNmEeKSXKj/",
    "publicado": "2026-11-01T20:38:23+0000"
-  },
-  {
-   "id": "18032436515685928",
-   "categoria": "musica",
-   "data_evento": null,
-   "horario": null,
-   "titulo": "Super show de brunovalentte com dois TT’s ✌🏻✌🏻 durante nosso almoço de domingo!!",
-   "legenda": "Super show de brunovalentte com dois TT’s ✌🏻✌🏻 durante nosso almoço de domingo!!",
-   "imagem": "data/img/18032436515685928.jpg",
-   "permalink": "https://www.instagram.com/reel/DfNlsLXyLvu/",
-   "publicado": "2026-11-01T20:34:12+0000"
   }
  ]
 }

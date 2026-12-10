@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:39:18.858201+00:00",
+ "updated": "2026-12-10T12:26:52.858943+00:00",
  "agenda": {
   "mes": "Dezembro",
   "cartaz": "data/img/18094237751234927.jpg",
@@ -73,10 +73,21 @@
  },
  "perfil": {
   "seguidores": 44377,
-  "posts": 641,
-  "views": 7634699
+  "posts": 642,
+  "views": 7634701
  },
  "posts": [
+  {
+   "id": "18009068727040874",
+   "categoria": "novidades",
+   "data_evento": null,
+   "horario": null,
+   "titulo": "E domingo vai ser como?! 🤔",
+   "legenda": "E domingo vai ser como?! 🤔 \nToooop com rafaellebeats 🎸✌🏻",
+   "imagem": "data/img/18009068727040874.jpg",
+   "permalink": "https://www.instagram.com/reel/Dgw-zEURPN4/",
+   "publicado": "2026-12-10T10:52:21+0000"
+  },
   {
    "id": "17897893587685439",
    "categoria": "novidades",
@@ -384,17 +395,6 @@
    "imagem": "data/img/18025129655714221.jpg",
    "permalink": "https://www.instagram.com/reel/DfNl92oSBZK/",
    "publicado": "2026-11-01T21:41:02+0000"
-  },
-  {
-   "id": "17970083373198811",
-   "categoria": "novidades",
-   "data_evento": null,
-   "horario": null,
-   "titulo": "Ruy toca 🎻 desde pequenino 🤣🤣🤣🤠✌🏻🫶🏻",
-   "legenda": "Ruy toca 🎻 desde pequenino 🤣🤣🤣🤠✌🏻🫶🏻",
-   "imagem": "data/img/17970083373198811.jpg",
-   "permalink": "https://www.instagram.com/reel/DfNmEeKSXKj/",
-   "publicado": "2026-11-01T20:38:23+0000"
   }
  ]
 }

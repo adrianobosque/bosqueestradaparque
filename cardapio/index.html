@@ -321,5 +321,6 @@ Promise.any([local,vivo]).catch(()=>{document.getElementById("menu").innerHTML='
 var b=document.querySelector(".fp");function loc(){var d=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Sao_Paulo"})),h=d.getHours()+d.getMinutes()/60,w=d.getDay();return w===6?h>=10&&h<17:w===0?h>=8&&h<17:false}
 function ver(){fetch("https://pedido.bosqueestradaparque.com.br/api/p/aberto",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){b.classList.toggle("on",!!j.online)}).catch(function(){b.classList.toggle("on",loc())})}
 ver();setInterval(ver,120000)})()</script>
-<script>document.querySelectorAll(".ano").forEach(e=>e.textContent=new Date().getFullYear())</script></body>
+<script>document.querySelectorAll(".ano").forEach(e=>e.textContent=new Date().getFullYear())</script><script src="https://admin.bosqueestradaparque.com.br/polaris-site.js" defer></script>
+</body>
 </html>

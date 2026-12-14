@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:26:25.205020+00:00",
+ "updated": "2026-12-14T23:07:06.355843+00:00",
  "agenda": {
   "mes": "Dezembro",
   "cartaz": "data/img/18094237751234927.jpg",
@@ -59,7 +59,8 @@
     "data": "19/12",
     "artista": "Fabio Buzzati",
     "show": "12h30",
-    "cafe": "10h"
+    "cafe": "10h",
+    "foto": "data/img/18096841808690536_1.jpg"
    },
    {
     "data": "20/12",
@@ -73,7 +74,7 @@
  "perfil": {
   "seguidores": 44436,
   "posts": 645,
-  "views": 7663126
+  "views": 7663240
  },
  "posts": [
   {
@@ -83,7 +84,7 @@
    "horario": "10h",
    "titulo": "📅 19–20/12 · Esquenta de Natal na estrada",
    "legenda": "📅 19–20/12 · Esquenta de Natal na estrada\n\n🗓 Sáb 19 · Fabio Buzzati — café 10h, almoço 12h, show 12h30\n\n🗓 Dom 20 · Leo Basilio — café 8h, almoço 12h, show 13h\n\n📍 Km 94 · Rota SP-312 · Itu/SP\n\nSem reserva · pet friendly · sem couvert\n\n⚠️ Em caso de chuva, o show pode ser cancelado sem aviso prévio.\n\nÚltimo fim de semana antes do Natal: junta a família e vem. Link na bio.",
-   "imagem": null,
+   "imagem": "data/img/18096841808690536.jpg",
    "permalink": "https://www.instagram.com/p/Dg5t7lEEk8g/",
    "publicado": "2026-12-13T20:17:22+0000"
   },
@@ -105,7 +106,7 @@
    "horario": null,
    "titulo": "Sempre fantástica performance do rafaellebeats no nosso almoço de domingo!!",
    "legenda": "Sempre fantástica performance do rafaellebeats no nosso almoço de domingo!!",
-   "imagem": null,
+   "imagem": "data/img/17914803534595116.jpg",
    "permalink": "https://www.instagram.com/reel/Dg5qsyWS-sV/",
    "publicado": "2026-12-13T19:53:20+0000"
   },

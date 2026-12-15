@@ -268,7 +268,10 @@ footer a{margin:0 8px}
 .maps-fab{position:fixed;right:16px;bottom:78px;z-index:30;display:flex;align-items:center;gap:6px;background:var(--creme);color:#1D2412;font:900 14px Overpass;text-transform:uppercase;text-decoration:none;padding:11px 16px 11px 12px;border-radius:40px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
 .maps-fab svg{width:20px;height:20px;color:#d93025}
 .wa svg{width:24px;height:24px}
-.dock{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:4px;padding:5px;border-radius:999px;background:rgba(18,22,12,.72);-webkit-backdrop-filter:saturate(1.6) blur(20px);backdrop-filter:saturate(1.6) blur(20px);border:1px solid rgba(248,240,208,.16);box-shadow:0 18px 40px -14px rgba(0,0,0,.7)}.dk{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px 0 14px;border-radius:999px;color:var(--creme);text-decoration:none;font:800 14px Overpass;letter-spacing:.02em;text-transform:uppercase;transition:background .2s,transform .2s cubic-bezier(.2,.8,.2,1)}.dk svg{width:20px;height:20px;flex:none}.dk:hover{background:rgba(248,240,208,.08)}.dk:active{transform:scale(.96)}.dk-c{background:var(--ouro);color:var(--asfalto)}.dk-c:hover{background:#F2A43A}@keyframes dockIn{from{opacity:0;transform:translateY(16px) scale(.96)}to{opacity:1;transform:none}}@media(max-width:420px){.dock .dk:not(.dk-c){padding:0 12px}.dock .dk:not(.dk-c) span{display:none}}.dock{transition:opacity .35s cubic-bezier(.2,.8,.2,1),transform .35s cubic-bezier(.2,.8,.2,1)}.dock.off{opacity:0;transform:translateY(20px);pointer-events:none}</style>
+.dock{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:4px;padding:5px;border-radius:999px;background:rgba(18,22,12,.72);-webkit-backdrop-filter:saturate(1.6) blur(20px);backdrop-filter:saturate(1.6) blur(20px);border:1px solid rgba(248,240,208,.16);box-shadow:0 18px 40px -14px rgba(0,0,0,.7)}.dk{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px 0 14px;border-radius:999px;color:var(--creme);text-decoration:none;font:800 14px Overpass;letter-spacing:.02em;text-transform:uppercase;transition:background .2s,transform .2s cubic-bezier(.2,.8,.2,1)}.dk svg{width:20px;height:20px;flex:none}.dk:hover{background:rgba(248,240,208,.08)}.dk:active{transform:scale(.96)}.dk-c{background:var(--ouro);color:var(--asfalto)}.dk-c:hover{background:#F2A43A}@keyframes dockIn{from{opacity:0;transform:translateY(16px) scale(.96)}to{opacity:1;transform:none}}@media(max-width:420px){.dock .dk:not(.dk-c){padding:0 12px}.dock .dk:not(.dk-c) span{display:none}}.dock{transition:opacity .35s cubic-bezier(.2,.8,.2,1),transform .35s cubic-bezier(.2,.8,.2,1)}.dock.off{opacity:0;transform:translateY(20px);pointer-events:none}.agenda li.canc .who{text-decoration:line-through;text-decoration-color:#E5484D;text-decoration-thickness:2px;opacity:.6}.agenda li.canc .dt{opacity:.55}.agenda .obs.cx{background:#E5484D;color:#fff}
+.day.canc{filter:saturate(.35)}.day.canc h3{text-decoration:line-through;text-decoration-color:#E5484D;text-decoration-thickness:3px}.day{position:relative}.day .stamp{position:absolute;right:16px;top:50%;transform:translateY(-50%) rotate(-10deg);border:3px solid #E5484D;color:#E5484D;background:rgba(255,255,255,.92);font:900 22px Overpass;text-transform:uppercase;letter-spacing:.04em;padding:6px 14px;border-radius:10px;box-shadow:0 10px 24px -8px rgba(0,0,0,.6)}
+.cartaz{position:relative}.cz-canc{position:absolute;left:12px;right:12px;bottom:12px;display:flex;flex-direction:column;gap:2px;align-items:flex-start;background:rgba(229,72,77,.95);color:#fff;font:900 15px Overpass;text-transform:uppercase;letter-spacing:.03em;padding:10px 14px;border-radius:14px;box-shadow:0 10px 26px -10px rgba(0,0,0,.6);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}.cz-canc small{font:700 12px Overpass;opacity:.9;text-transform:none;letter-spacing:0}
+</style>
 </head>
 <body>
 
@@ -603,20 +606,21 @@ function montaAgenda(ag){
     const ini=fut[0].dt, fds=fut.filter(i=>(i.dt-ini)/864e5<=3);
     const ehHoje=fds.some(i=>+i.dt===+hoje);
     document.getElementById("fds-tit").textContent=ehHoje?"Hoje no Bosque":"Próximo fim de semana";
-    wk.innerHTML=fds.map((i,k)=>`<article class="day${i.foto?" art":""}" style="background-image:url(${esc(i.foto||FOTOS[k%FOTOS.length])})">
+    wk.innerHTML=fds.map((i,k)=>`<article class="day${i.foto?" art":""}${i.cancelado?" canc":""}" style="background-image:url(${esc(i.foto||FOTOS[k%FOTOS.length])})">
       <div class="when"><span class="pill">${+i.dt===+hoje?"Hoje":DIAS[i.dt.getDay()]} ${i.data}</span>${i.obs?`<span class="pill r">${esc(i.obs)}</span>`:""}</div>
       <h3>${esc(i.artista)}</h3>
-      <div class="t">${i.show?`<span>Show às<b>${esc(i.show)}</b></span>`:""}</div>
+      <div class="t">${i.cancelado?`<span>${esc(i.motivo||"Show cancelado")}</span>`:i.show?`<span>Show às<b>${esc(i.show)}</b></span>`:""}</div>${i.cancelado?'<span class="stamp">✕ Cancelado</span>':""}
     </article>`).join("");
   } else wk.innerHTML='<p>A agenda do próximo mês sai em breve no nosso Instagram.</p>';
   document.getElementById("mesbox").hidden=false;
   document.getElementById("mes-tit").textContent="Agenda de "+ag.mes;
   const prox=fut[0];
-  document.getElementById("mes-list").innerHTML=it.map(i=>`<li class="${i.dt<hoje?"past":""}${prox&&+i.dt===+prox.dt?" now":""}">
+  document.getElementById("mes-list").innerHTML=it.map(i=>`<li class="${i.dt<hoje?"past":""}${prox&&+i.dt===+prox.dt?" now":""}${i.cancelado?" canc":""}">
     <span class="dt">${i.data}<small>${DIAS[i.dt.getDay()].slice(0,3)}</small></span>
-    <span><span class="who">${esc(i.artista)}</span>${i.obs?`<span class="obs">${esc(i.obs)}</span>`:""}</span>
-    <span class="hr">${esc(i.show||"")}</span></li>`).join("");
-  if(ag.cartaz){const c=document.getElementById("cartaz");c.href=ag.cartaz;document.getElementById("cartaz-img").src=ag.cartaz;c.hidden=false;}
+    <span><span class="who">${esc(i.artista)}</span>${i.cancelado?`<span class="obs cx">✕ Cancelado</span>`:i.obs?`<span class="obs">${esc(i.obs)}</span>`:""}</span>
+    <span class="hr">${i.cancelado?"—":esc(i.show||"")}</span></li>`).join("");
+  if(ag.cartaz){const c=document.getElementById("cartaz");c.href=ag.cartaz;document.getElementById("cartaz-img").src=ag.cartaz;c.hidden=false;
+    const nc=it.filter(i=>i.cancelado&&i.dt>=hoje);let tag=c.querySelector(".cz-canc");if(nc.length){if(!tag){tag=document.createElement("span");tag.className="cz-canc";c.appendChild(tag)}tag.innerHTML=`✕ ${nc.length===1?"1 show cancelado":nc.length+" shows cancelados"}<small>${nc.map(i=>i.data).join(" · ")}</small>`}else if(tag)tag.remove();}
 }
 
 const LABEL={musica:"Música ao vivo",eventos:"Evento",novidades:"Novidade"};let posts=[];
@@ -678,13 +682,17 @@ function contador(n){
 }
 Promise.all([
   fetch("data/agenda.json?"+Date.now()).then(r=>r.json()).catch(()=>null),
-  fetch("data/instagram.json?"+Date.now()).then(r=>r.json()).catch(()=>({}))
-]).then(([man,ig])=>{
+  fetch("data/instagram.json?"+Date.now()).then(r=>r.json()).catch(()=>({})),
+  fetch("https://admin.bosqueestradaparque.com.br/api/publico/agenda").then(r=>r.json()).catch(()=>null)
+]).then(([man,ig,adm])=>{
   posts=ig.posts||[];if(ig.perfil&&ig.perfil.views){const v=ig.perfil.views;document.getElementById("views").textContent=(v/1e6).toLocaleString("pt-BR",{maximumFractionDigits:1})+" mi";}contador((ig.perfil&&ig.perfil.seguidores)||42586);
   const igAg=ig.agenda&&ig.agenda.itens&&ig.agenda.itens.length?ig.agenda:null;
   // usa a agenda do Instagram se for mais nova que a manual
   const base=igAg&&(!man||ig.agenda.mes!==man.mes||ig.agenda.itens.length>=man.itens.length)?igAg:man;
-  montaAgenda(aplicaSemana(base,ig.semana));
+  const ag=aplicaSemana(base,ig.semana);
+  // status em tempo real do admin: show cancelado ou dia fechado aparece riscado com selo
+  if(ag&&ag.itens&&adm&&adm.itens){const st={};adm.itens.forEach(x=>{st[x.data]=x});ag.itens=ag.itens.map(i=>{const x=st[(i.data||"").slice(0,5)];return x&&x.status==="cancelado"?{...i,cancelado:1,motivo:x.motivo}:i})}
+  montaAgenda(ag);
   render("todos");
 });
 </script>

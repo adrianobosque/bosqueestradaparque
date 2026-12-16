@@ -271,6 +271,9 @@ footer a{margin:0 8px}
 .dock{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:4px;padding:5px;border-radius:999px;background:rgba(18,22,12,.72);-webkit-backdrop-filter:saturate(1.6) blur(20px);backdrop-filter:saturate(1.6) blur(20px);border:1px solid rgba(248,240,208,.16);box-shadow:0 18px 40px -14px rgba(0,0,0,.7)}.dk{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px 0 14px;border-radius:999px;color:var(--creme);text-decoration:none;font:800 14px Overpass;letter-spacing:.02em;text-transform:uppercase;transition:background .2s,transform .2s cubic-bezier(.2,.8,.2,1)}.dk svg{width:20px;height:20px;flex:none}.dk:hover{background:rgba(248,240,208,.08)}.dk:active{transform:scale(.96)}.dk-c{background:var(--ouro);color:var(--asfalto)}.dk-c:hover{background:#F2A43A}@keyframes dockIn{from{opacity:0;transform:translateY(16px) scale(.96)}to{opacity:1;transform:none}}@media(max-width:420px){.dock .dk:not(.dk-c){padding:0 12px}.dock .dk:not(.dk-c) span{display:none}}.dock{transition:opacity .35s cubic-bezier(.2,.8,.2,1),transform .35s cubic-bezier(.2,.8,.2,1)}.dock.off{opacity:0;transform:translateY(20px);pointer-events:none}.agenda li.canc .who{text-decoration:line-through;text-decoration-color:#E5484D;text-decoration-thickness:2px;opacity:.6}.agenda li.canc .dt{opacity:.55}.agenda .obs.cx{background:#E5484D;color:#fff}
 .day.canc{filter:saturate(.35)}.day.canc h3{text-decoration:line-through;text-decoration-color:#E5484D;text-decoration-thickness:3px}.day{position:relative}.day .stamp{position:absolute;right:16px;top:50%;transform:translateY(-50%) rotate(-10deg);border:3px solid #E5484D;color:#E5484D;background:rgba(255,255,255,.92);font:900 22px Overpass;text-transform:uppercase;letter-spacing:.04em;padding:6px 14px;border-radius:10px;box-shadow:0 10px 24px -8px rgba(0,0,0,.6)}
 .cartaz{position:relative}.cz-canc{position:absolute;left:12px;right:12px;bottom:12px;display:flex;flex-direction:column;gap:2px;align-items:flex-start;background:rgba(229,72,77,.95);color:#fff;font:900 15px Overpass;text-transform:uppercase;letter-spacing:.03em;padding:10px 14px;border-radius:14px;box-shadow:0 10px 26px -10px rgba(0,0,0,.6);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}.cz-canc small{font:700 12px Overpass;opacity:.9;text-transform:none;letter-spacing:0}
+.agenda li.scanc .who{text-decoration:line-through;text-decoration-color:#F2A43A;text-decoration-thickness:2px;opacity:.75}.agenda .obs.sx{background:#F2A43A;color:#1D2412}
+.day.scanc h3{text-decoration:line-through;text-decoration-color:#F2A43A;text-decoration-thickness:3px}.day .stamp.sx{border-color:#F2A43A;color:#B86A00}
+.cz-canc b{display:block;font:900 15px Overpass}.cz-canc b.l2{margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.3)}.cz-canc b small{display:block;font:700 12px Overpass;text-transform:none;opacity:.9}.cz-canc.sx{background:rgba(242,164,58,.96);color:#1D2412}
 </style>
 </head>
 <body>
@@ -606,21 +609,22 @@ function montaAgenda(ag){
     const ini=fut[0].dt, fds=fut.filter(i=>(i.dt-ini)/864e5<=3);
     const ehHoje=fds.some(i=>+i.dt===+hoje);
     document.getElementById("fds-tit").textContent=ehHoje?"Hoje no Bosque":"Próximo fim de semana";
-    wk.innerHTML=fds.map((i,k)=>`<article class="day${i.foto?" art":""}${i.cancelado?" canc":""}" style="background-image:url(${esc(i.foto||FOTOS[k%FOTOS.length])})">
+    wk.innerHTML=fds.map((i,k)=>`<article class="day${i.foto?" art":""}${i.cancelado?(i.fechado?" canc":" scanc"):""}" style="background-image:url(${esc(i.foto||FOTOS[k%FOTOS.length])})">
       <div class="when"><span class="pill">${+i.dt===+hoje?"Hoje":DIAS[i.dt.getDay()]} ${i.data}</span>${i.obs?`<span class="pill r">${esc(i.obs)}</span>`:""}</div>
       <h3>${esc(i.artista)}</h3>
-      <div class="t">${i.cancelado?`<span>${esc(i.motivo||"Show cancelado")}</span>`:i.show?`<span>Show às<b>${esc(i.show)}</b></span>`:""}</div>${i.cancelado?'<span class="stamp">✕ Cancelado</span>':""}
+      <div class="t">${i.cancelado?`<span>${esc(i.fechado?"Bosque fechado neste dia":"Restaurante aberto no coberto")}</span>`:i.show?`<span>Show às<b>${esc(i.show)}</b></span>`:""}</div>${i.cancelado?(i.fechado?'<span class="stamp">✕ Fechado</span>':'<span class="stamp sx">✕ Show cancelado</span>'):""}
     </article>`).join("");
   } else wk.innerHTML='<p>A agenda do próximo mês sai em breve no nosso Instagram.</p>';
   document.getElementById("mesbox").hidden=false;
   document.getElementById("mes-tit").textContent="Agenda de "+ag.mes;
   const prox=fut[0];
-  document.getElementById("mes-list").innerHTML=it.map(i=>`<li class="${i.dt<hoje?"past":""}${prox&&+i.dt===+prox.dt?" now":""}${i.cancelado?" canc":""}">
+  document.getElementById("mes-list").innerHTML=it.map(i=>`<li class="${i.dt<hoje?"past":""}${prox&&+i.dt===+prox.dt?" now":""}${i.cancelado?(i.fechado?" canc":" scanc"):""}">
     <span class="dt">${i.data}<small>${DIAS[i.dt.getDay()].slice(0,3)}</small></span>
-    <span><span class="who">${esc(i.artista)}</span>${i.cancelado?`<span class="obs cx">✕ Cancelado</span>`:i.obs?`<span class="obs">${esc(i.obs)}</span>`:""}</span>
+    <span><span class="who">${esc(i.artista)}</span>${i.cancelado?(i.fechado?`<span class="obs cx">✕ Fechado</span>`:`<span class="obs sx">✕ Show cancelado · aberto no coberto</span>`):i.obs?`<span class="obs">${esc(i.obs)}</span>`:""}</span>
     <span class="hr">${i.cancelado?"—":esc(i.show||"")}</span></li>`).join("");
   if(ag.cartaz){const c=document.getElementById("cartaz");c.href=ag.cartaz;document.getElementById("cartaz-img").src=ag.cartaz;c.hidden=false;
-    const nc=it.filter(i=>i.cancelado&&i.dt>=hoje);let tag=c.querySelector(".cz-canc");if(nc.length){if(!tag){tag=document.createElement("span");tag.className="cz-canc";c.appendChild(tag)}tag.innerHTML=`✕ ${nc.length===1?"1 show cancelado":nc.length+" shows cancelados"}<small>${nc.map(i=>i.data).join(" · ")}</small>`}else if(tag)tag.remove();}
+    const fe=it.filter(i=>i.cancelado&&i.fechado&&i.dt>=hoje),sc=it.filter(i=>i.cancelado&&!i.fechado&&i.dt>=hoje);let tag=c.querySelector(".cz-canc");if(fe.length||sc.length){if(!tag){tag=document.createElement("span");tag.className="cz-canc";c.appendChild(tag)}tag.classList.toggle("sx",!fe.length);
+      tag.innerHTML=(fe.length?`<b>✕ Fechado ${fe.map(i=>i.data).join(" · ")}</b>`:"")+(sc.length?`<b class="${fe.length?"l2":""}">✕ Show cancelado ${sc.map(i=>i.data).join(" · ")}<small>restaurante aberto no coberto</small></b>`:"")}else if(tag)tag.remove();}
 }
 
 const LABEL={musica:"Música ao vivo",eventos:"Evento",novidades:"Novidade"};let posts=[];
@@ -691,7 +695,7 @@ Promise.all([
   const base=igAg&&(!man||ig.agenda.mes!==man.mes||ig.agenda.itens.length>=man.itens.length)?igAg:man;
   const ag=aplicaSemana(base,ig.semana);
   // status em tempo real do admin: show cancelado ou dia fechado aparece riscado com selo
-  if(ag&&ag.itens&&adm&&adm.itens){const st={};adm.itens.forEach(x=>{st[x.data]=x});ag.itens=ag.itens.map(i=>{const x=st[(i.data||"").slice(0,5)];return x&&x.status==="cancelado"?{...i,cancelado:1,motivo:x.motivo}:i})}
+  if(ag&&ag.itens&&adm&&adm.itens){const st={};adm.itens.forEach(x=>{st[x.data]=x});ag.itens=ag.itens.map(i=>{const x=st[(i.data||"").slice(0,5)];return x&&x.status==="cancelado"?{...i,cancelado:1,fechado:x.fechado===undefined?1:!!x.fechado,motivo:x.motivo}:i})}
   montaAgenda(ag);
   render("todos");
 });

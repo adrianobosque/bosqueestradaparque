@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:54:57.012955+00:00",
+ "updated": "2026-12-16T07:50:59.822093+00:00",
  "agenda": {
   "mes": "Dezembro",
   "cartaz": "data/img/18094237751234927.jpg",
@@ -72,9 +72,9 @@
   ]
  },
  "perfil": {
-  "seguidores": 44432,
-  "posts": 647,
-  "views": 7665510
+  "seguidores": 44428,
+  "posts": 646,
+  "views": 7668245
  },
  "posts": [
   {
@@ -254,17 +254,6 @@
    "publicado": "2026-11-25T00:56:35+0000"
   },
   {
-   "id": "18242513581318057",
-   "categoria": "musica",
-   "data_evento": "25/12",
-   "horario": "10h",
-   "titulo": "E quem ai ja esta no clima de natal?! 🎅🏻",
-   "legenda": "E quem ai ja esta no clima de natal?! 🎅🏻 \n\nPelo 2º ano seguido, o Natal no Bosque tem mesa farta, brasa acesa e super show da Pamela RockStation 🎄🎸\n\n📅 25/12 · Almoço especial de Natal\n\nCafé Western desde as 10h, almoço a partir das 12h e show às 12h30.\n\n📍 Km 94 da Rota SP-312, Itu · Pet friendly · Sem couvert\n\n☔ Em caso de chuva, o show pode ser cancelado sem aviso prévio.\n\nMarca quem vai passar o",
-   "imagem": "data/img/18242513581318057.jpg",
-   "permalink": "https://www.instagram.com/reel/DgILJ7hRACE/",
-   "publicado": "2026-11-24T14:32:58+0000"
-  },
-  {
    "id": "18155981590531606",
    "categoria": "musica",
    "data_evento": "28/11",
@@ -395,6 +384,17 @@
    "imagem": "data/img/17991768225090588.jpg",
    "permalink": "https://www.instagram.com/p/Dfn98JYEbU9/",
    "publicado": "2026-11-12T02:19:32+0000"
+  },
+  {
+   "id": "17955518367316878",
+   "categoria": "musica",
+   "data_evento": null,
+   "horario": null,
+   "titulo": "🌲 NOVIDADE NA ESTRADA: nosso site novo está no ar! 🤠✌🏻",
+   "legenda": "🌲 NOVIDADE NA ESTRADA: nosso site novo está no ar! 🤠✌🏻\n\nAgora ficou muito mais fácil planejar seu passeio até o Bosque:\n\n🎸 Agenda de shows: quem toca em cada fim de semana, sempre com os clássicos de Rock, Country, Folk e Blues\n\n🌤️ Clima ao vivo no Km 94: confira o tempo antes de pegar a estrada\n📍 Rota direto no Google Maps\n📋 Cardápio, horários e as respostas pras dúvidas mais comuns\n🐾 Pet friendl",
+   "imagem": "data/img/17955518367316878.jpg",
+   "permalink": "https://www.instagram.com/p/Dfn4-BfxUcT/",
+   "publicado": "2026-11-12T01:38:16+0000"
   }
  ]
 }

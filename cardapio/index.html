@@ -267,7 +267,7 @@ function abre(k){
     const lab=one?"Escolha 1":req?`Escolha ${g.min} a ${g.max}`:g.max>1?`Opcional · até ${g.max}`:"Opcional";
     return `<div class="grp"><h4>${esc(nome(txt(g.t)).replace(/\?$/,""))}<span class="${req?"req":""}">${lab}</span></h4><ul>${g.i.map(x=>{const [n,p]=Array.isArray(x)?x:[x,0];return `<li><span>${esc(nome(txt(n)))}</span>${p?`<em>+ R$ ${reais(p)}</em>`:""}</li>`}).join("")}</ul></div>`}).join("");
   document.getElementById("panel").innerHTML=`${foto(it,"ph")}<div class="bd"><h3>${esc(nome(it.n))}</h3>${tags(it,c)}${esgotado(it)?AVISO:""}${it.d?`<p class="desc">${esc(txt(it.d))}</p>`:""}${preco(it.p)}${grupos}
-    <div class="cta">🛎️ <b>Peça no totem de autoatendimento.</b> Pague no totem, guarde seu código de 5 dígitos e retire no balcão quando ele aparecer como <b>Pronto</b> na TV.</div></div>`;
+    <div class="cta">📱 <b>Peça pelo celular</b> em <a href="https://pedido.bosqueestradaparque.com.br" style="color:inherit;font-weight:700">pedido.bosqueestradaparque.com.br</a> ou no caixa. Pague, guarde sua senha e retire no balcão quando ela aparecer como <b>Pronto</b> na TV.</div></div>`;
   const ph=document.querySelector("#panel .ph");const b=document.createElement("button");b.className="x";b.setAttribute("aria-label","Fechar");b.textContent="✕";b.onclick=fecha;(ph||document.getElementById("panel")).prepend(b);
   document.getElementById("sheet").classList.add("on");document.body.style.overflow="hidden";history.pushState({m:1},"");
 }

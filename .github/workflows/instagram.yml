@@ -21,9 +21,6 @@ jobs:
         continue-on-error: true
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          ZIG_TOKEN: ${{ secrets.ZIG_TOKEN }}
-          ZIG_LOJA: ${{ secrets.ZIG_LOJA }}
-          ZIG_MENU: ${{ vars.ZIG_MENU }}
       - run: python scripts/sync_google.py
         continue-on-error: true
         env:

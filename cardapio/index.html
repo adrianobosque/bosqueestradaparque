@@ -194,7 +194,6 @@ body{padding-bottom:96px}
 <div class="sheet" id="sheet" aria-hidden="true"><div class="panel" role="dialog" aria-modal="true" id="panel"></div></div>
 
 <script>
-const ZIG="https://zig-public-files.zig.fun/images/";
 // categorias: ordem, nome, foto real do Bosque, texto
 const CATS={
   "Café da manha":{t:"Café Western Texano",ic:"☕",img:"../img/cafe.jpg",sub:"Sáb e feriados a partir das 10h · Dom a partir das 8h · Bandejas servidas o dia todo",o:1},
@@ -223,7 +222,7 @@ const preco=c=>`<span class="pr"><small>R$</small>${reais(c)}</span>`;
 const lixo=g=>!g.i.length||g.i.every(x=>(Array.isArray(x)?x[0]:x)==="Copo")||g.i.some(x=>/finalizar pedido/i.test(Array.isArray(x)?x[0]:x));
 const ehSig=n=>Object.prototype.hasOwnProperty.call(SIG,nome(n).toLowerCase());
 function foto(it,cls){
-  const src=(it.img&&/\/img\/c\//.test(it.img)?it.img:"")||SIG[nome(it.n).toLowerCase()]||(it.img?(/^https?:/.test(it.img)?it.img:ZIG+it.img):"");
+  const src=(it.img&&/\/img\/c\//.test(it.img)?it.img:"")||SIG[nome(it.n).toLowerCase()]||(it.img&&/^https?:/.test(it.img)&&!/zig/i.test(it.img)?it.img:"");
   return src?`<div class="${cls}" style="background-image:url('${esc(src)}')" data-ic="${it._ic}"></div>`:`<div class="${cls}"><div class="gfx">${it._ic}</div></div>`;
 }
 function tags(it,c){
@@ -300,7 +299,7 @@ function aplica(d){if(d&&d.hoje_op!==undefined&&!!d.hoje_op!==HOJE_OP){HOJE_OP=!
   render(document.getElementById("q").value||"");
   if(d.updated){const u=new Date(d.updated);document.getElementById("upd").textContent=`Cardápio atualizado em ${u.toLocaleDateString("pt-BR")} às ${u.toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"})}. Preços e disponibilidade podem mudar.`}
 }
-// 1) mostra na hora a cópia do site; 2) confere a Zig ao vivo e troca só se algo mudou
+// 1) mostra na hora a cópia do site; 2) confere o nosso admin ao vivo e troca só se algo mudou
 const ADMIN="https://admin.bosqueestradaparque.com.br/api/publico/esgotados";let ESG=null,BASE=null;
 function comEsg(d){if(!ESG||!ESG.length||d.fonte==="ao-vivo")return d;const vivo=d.fonte==="ao-vivo",idx={};d.cats.forEach(c=>c.i.forEach(it=>idx[String(it.n).trim().toLowerCase()]=it));
   const cats=d.cats.map(c=>({...c,i:c.i.slice()}));for(const x of ESG){const k=String(x.n).trim().toLowerCase(),it=idx[k];if(it){if(!vivo)it.esg=1;continue}if(!x.p)continue;
@@ -309,7 +308,7 @@ function comEsg(d){if(!ESG||!ESG.length||d.fonte==="ao-vivo")return d;const vivo
 const aplicaBase=d=>{BASE=d;aplica(comEsg(d))};
 fetch(ADMIN+"?"+Date.now()).then(r=>r.json()).then(e=>{ESG=e.itens||[];if(BASE)aplica(comEsg(BASE))}).catch(()=>{});
 const local=pega("../data/menu.json?"+Date.now(),8000).then(aplicaBase);
-// 1º worker do cardápio (Zig na hora), 2º Zig na hora pelo admin, 3º cardápio do admin (15 min), 4º cópia do site
+// fonte: só o nosso admin (fotos em admin…/img/c/); a cópia do site é o plano B
 const MENU="https://cardapio-api.bosqueestradaparque.com.br/",MENU2="https://admin.bosqueestradaparque.com.br/api/publico/vivo";
 const buscaVivo=()=>pega(MENU2+"?"+Date.now(),8000).catch(()=>pega(LIVE+"?"+Date.now(),10000)); // só o nosso sistema (Zig desligada)
 const vivo=Promise.all([buscaVivo(),local.catch(()=>0)]).then(([d])=>aplicaBase(d));

@@ -1,82 +1,116 @@
 {
- "updated": "2026-12-20T20:14:00.996613+00:00",
+ "updated": "2026-12-20T23:45:18.154907+00:00",
  "agenda": {
-  "mes": "Dezembro",
-  "cartaz": "data/img/18094237751234927.jpg",
+  "mes": "Janeiro",
+  "cartaz": "data/img/18000228677840890.jpg",
   "itens": [
    {
-    "data": "05/12",
-    "artista": "Phil Aygah",
-    "show": "12h30"
-   },
-   {
-    "data": "06/12",
-    "artista": "Duo Aragramma",
-    "show": "13h"
-   },
-   {
-    "data": "12/12",
+    "data": "09/01",
     "artista": "Gu Salvator",
     "show": "12h30"
    },
    {
-    "data": "13/12",
+    "data": "10/01",
     "artista": "Rafa LeBeats",
     "show": "13h"
    },
    {
-    "data": "19/12",
-    "artista": "Fabio Buzatti",
+    "data": "16/01",
+    "artista": "Leo Basilio",
     "show": "12h30"
    },
    {
-    "data": "20/12",
-    "artista": "Leo Basilio",
+    "data": "17/01",
+    "artista": "Aragramma",
     "show": "13h"
    },
    {
-    "data": "25/12",
-    "artista": "Pamela RockStation",
+    "data": "23/01",
+    "artista": "Sam Galler",
     "show": "12h30"
    },
    {
-    "data": "26/12",
-    "artista": "Geraldo Barba Blue",
+    "data": "24/01",
+    "artista": "Pamela Rock Station",
+    "show": "13h"
+   },
+   {
+    "data": "30/01",
+    "artista": "Lais Gonzalez",
     "show": "12h30"
    },
    {
-    "data": "27/12",
+    "data": "31/01",
     "artista": "Johnny Voxx",
     "show": "13h"
    }
   ]
  },
  "semana": {
-  "post": "https://www.instagram.com/p/Dg5t7lEEk8g/",
-  "publicado": "2026-12-13T20:17:22+0000",
+  "post": "https://www.instagram.com/p/DhL-dcIkWKK/",
+  "publicado": "2026-12-20T22:28:08+0000",
   "itens": [
    {
-    "data": "19/12",
-    "artista": "Fabio Buzzati",
+    "data": "09/01",
+    "artista": "Gu Salvator",
     "show": "12h30",
     "cafe": "10h",
-    "foto": "data/img/18096841808690536_1.jpg"
+    "foto": "data/img/18012470832007903_1.jpg"
    },
    {
-    "data": "20/12",
-    "artista": "Leo Basilio",
+    "data": "10/01",
+    "artista": "Rafa LeBeats",
     "show": "13h",
     "cafe": "8h",
-    "foto": "data/img/18096841808690536_2.jpg"
+    "foto": "data/img/18012470832007903_2.jpg"
+   },
+   {
+    "data": "09/01",
+    "artista": "Obrigado por 2026",
+    "show": null,
+    "foto": "data/img/18012470832007903_3.jpg"
    }
   ]
  },
  "perfil": {
-  "seguidores": 44391,
-  "posts": 646,
+  "seguidores": 44389,
+  "posts": 650,
   "views": 7672300
  },
  "posts": [
+  {
+   "id": "18012470832007903",
+   "categoria": "musica",
+   "data_evento": "10/01",
+   "horario": "10h",
+   "titulo": "📅 09–10/01 · Abertura da temporada 2027",
+   "legenda": "📅 09–10/01 · Abertura da temporada 2027\n\n🗓 Sáb 09 · Gu Salvator — café 10h, almoço 12h, show 12h30\n🗓 Dom 10 · Rafa LeBeats — café 8h, almoço 12h, show 13h\n\n📍 Km 94 · Rota SP-312 · Itu/SP\n\nSem reserva · pet friendly · sem couvert\n\n⚠️ Em caso de chuva, o show pode ser cancelado sem aviso prévio.\n\n🌧️ Recesso de fim de ano: com a previsão de muita chuva nas festas, vamos fazer uma pausa. Estaremos fec",
+   "imagem": "data/img/18012470832007903.jpg",
+   "permalink": "https://www.instagram.com/p/DhL-dcIkWKK/",
+   "publicado": "2026-12-20T22:28:08+0000"
+  },
+  {
+   "id": "18104059817648082",
+   "categoria": "musica",
+   "data_evento": "25/12",
+   "horario": "12h30",
+   "titulo": "Obrigado, 2026! 💛",
+   "legenda": "Obrigado, 2026! 💛\n\nFoi um ano maravilhoso de estrada: cada quilômetro rodado até o km 94, cada mesa cheia, cada café western, cada brasa e cada show. Nada disso existe sem vocês.\n\n🎄 Agora a gente faz uma pausa: recesso de Natal e Ano Novo, de 25/12 a 03/01.\n\nE voltamos com tudo, abrindo a temporada 2027:\n\n🗓 Sáb 09/01 · Gu Salvator · show 12h30\n🗓 Dom 10/01 · Rafa LeBeats · show 13h\n\nFeliz Natal e u",
+   "imagem": "data/img/18104059817648082.jpg",
+   "permalink": "https://www.instagram.com/p/DhL9wMYR9sN/",
+   "publicado": "2026-12-20T22:22:38+0000"
+  },
+  {
+   "id": "18192088672422075",
+   "categoria": "musica",
+   "data_evento": "25/12",
+   "horario": "12h30",
+   "titulo": "Fim da temporada 2026! 🎸🌲",
+   "legenda": "Fim da temporada 2026! 🎸🌲\n\nChoveu, mas teve Bosque até o último show: Leo Basilio fechou o ano no palco do km 94. Obrigado a cada um que pegou a estrada com a gente em 2026, neste fim de semana e o ano inteiro. 💛\n\n🎄 Feliz Natal e um 2027 cheio de estrada! \n\nEstaremos em recesso de 25/12 a 03/01.\n\nE já anota a volta, abrindo a temporada 2027:\n\n🗓 Sáb 09 · Gu Salvator · show 12h30\n🗓 Dom 10 · Rafa LeB",
+   "imagem": "data/img/18192088672422075.jpg",
+   "permalink": "https://www.instagram.com/reel/DhL8_gNx6tv/",
+   "publicado": "2026-12-20T22:16:43+0000"
+  },
   {
    "id": "18659937406056391",
    "categoria": "musica",
@@ -254,6 +288,17 @@
    "publicado": "2026-11-25T00:56:35+0000"
   },
   {
+   "id": "18094237751234927",
+   "categoria": "musica",
+   "data_evento": "05/12",
+   "horario": "12h30",
+   "titulo": "AGENDA DE DEZEMBRO 🎸",
+   "legenda": "AGENDA DE DEZEMBRO 🎸\n\nMúsica ao vivo, boa comida e bons encontros no km 94.\n\n05/12 · Phil Aygah · show 12h30\n06/12 · Duo Aragramma · show 13h\n\n12/12 · Gu Salvator · show 12h30\n13/12 · Rafa LeBeats · show 13h\n\n19/12 · Fabio Buzatti · show 12h30\n20/12 · Leo Basilio · show 13h\n\n25/12 · 🤘🏻🤶🏻 Pamela RockStation 🤶🏻🤘🏻· show 12h30\n\n26/12 · Geraldo Barba Blue · show 12h30\n27/12 · Johnny Voxx · show 13h\n\n🎄 ",
+   "imagem": "data/img/18094237751234927.jpg",
+   "permalink": "https://www.instagram.com/p/DgIEcycEbFK/",
+   "publicado": "2026-11-24T13:32:07+0000"
+  },
+  {
    "id": "18155981590531606",
    "categoria": "musica",
    "data_evento": "28/11",
@@ -351,50 +396,6 @@
    "imagem": "data/img/17913878502589318.jpg",
    "permalink": "https://www.instagram.com/p/Dfp9em2STWV/",
    "publicado": "2026-11-12T20:55:18+0000"
-  },
-  {
-   "id": "18115804601596195",
-   "categoria": "musica",
-   "data_evento": "15/11",
-   "horario": "10h",
-   "titulo": "📅 14–15/11 · Fim de semana sempre com música ao vivo",
-   "legenda": "📅 14–15/11 · Fim de semana sempre com música ao vivo\n\nEstrada, café western e show no Bosque 🎸\n\n🗓 Sáb 14 · Ani Belle — café 10h, almoço 12h, show 12h30\n\n🗓 Dom 15 (feriado) · Rafa LeBeats — café 8h, almoço 12h, show 13h\n\n📍 Km 94 da Rota SP-312, Itu · Sem reserva · Pet friendly · Sem couvert\nManda pra quem vai pegar a estrada com você 🏍️\n\nmúsica ao vivo Itu · café da manhã Itu · feriado no interior ",
-   "imagem": "data/img/18115804601596195.jpg",
-   "permalink": "https://www.instagram.com/reel/Dfn-vw7xA4q/",
-   "publicado": "2026-11-12T02:27:55+0000"
-  },
-  {
-   "id": "18150123850562845",
-   "categoria": "novidades",
-   "data_evento": null,
-   "horario": null,
-   "titulo": "No ar 🤠✌🏻",
-   "legenda": "No ar 🤠✌🏻",
-   "imagem": "data/img/18150123850562845.jpg",
-   "permalink": "https://www.instagram.com/reel/Dfn-MT3xQJC/",
-   "publicado": "2026-11-12T02:22:25+0000"
-  },
-  {
-   "id": "17991768225090588",
-   "categoria": "musica",
-   "data_evento": "15/11",
-   "horario": "10h",
-   "titulo": "📅 14–15/11 · Fim de semana com música ao vivo",
-   "legenda": "📅 14–15/11 · Fim de semana com música ao vivo\n\nEstrada, café western e show no Bosque 🎸\n\n🗓 Sáb 14 · Ani Belle — café 10h, almoço 12h, show 12h30\n\n🗓 Dom 15 (feriado) · Rafa LeBeats — café 8h, almoço 12h, show 13h\n\n📍 Km 94 da Rota SP-312, Itu · Sem reserva · Pet friendly · Sem couvert\n\nManda pra quem vai pegar a estrada com você 🏍️\n\nO destino de quem vive a estrada 🤠✌🏻\n\nmúsica ao vivo Itu · café da ",
-   "imagem": "data/img/17991768225090588.jpg",
-   "permalink": "https://www.instagram.com/p/Dfn98JYEbU9/",
-   "publicado": "2026-11-12T02:19:32+0000"
-  },
-  {
-   "id": "17955518367316878",
-   "categoria": "musica",
-   "data_evento": null,
-   "horario": null,
-   "titulo": "🌲 NOVIDADE NA ESTRADA: nosso site novo está no ar! 🤠✌🏻",
-   "legenda": "🌲 NOVIDADE NA ESTRADA: nosso site novo está no ar! 🤠✌🏻\n\nAgora ficou muito mais fácil planejar seu passeio até o Bosque:\n\n🎸 Agenda de shows: quem toca em cada fim de semana, sempre com os clássicos de Rock, Country, Folk e Blues\n\n🌤️ Clima ao vivo no Km 94: confira o tempo antes de pegar a estrada\n📍 Rota direto no Google Maps\n📋 Cardápio, horários e as respostas pras dúvidas mais comuns\n🐾 Pet friendl",
-   "imagem": "data/img/17955518367316878.jpg",
-   "permalink": "https://www.instagram.com/p/Dfn4-BfxUcT/",
-   "publicado": "2026-11-12T01:38:16+0000"
   }
  ]
 }

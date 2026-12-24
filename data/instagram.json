@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:42:30.862211+00:00",
+ "updated": "2026-12-24T19:53:28.848339+00:00",
  "agenda": {
   "mes": "Janeiro",
   "cartaz": "data/img/18000228677840890.jpg",
@@ -63,21 +63,26 @@
     "show": "13h",
     "cafe": "8h",
     "foto": "data/img/18012470832007903_2.jpg"
-   },
-   {
-    "data": "09/01",
-    "artista": "Obrigado por 2026",
-    "show": null,
-    "foto": "data/img/18012470832007903_3.jpg"
    }
   ]
  },
  "perfil": {
-  "seguidores": 44373,
-  "posts": 651,
+  "seguidores": 44371,
+  "posts": 652,
   "views": 7687713
  },
  "posts": [
+  {
+   "id": "18124363856053717",
+   "categoria": "musica",
+   "data_evento": "03/01",
+   "horario": null,
+   "titulo": "Feliz Natal, estrada! 🎄✨",
+   "legenda": "Feliz Natal, estrada! 🎄✨\n\nQue a sua estrada seja cheia de luz, boas companhias e mesa farta. Obrigado por cada visita, cada café, cada brasa e cada show que vivemos juntos em 2026. 💛\n\nEstamos em recesso até 03/01 e voltamos no sábado, 09/01, abrindo a temporada 2027 com muita música ao vivo.\n\nUm abraço da equipe Bosque Estrada Parque 🌲\n\n📍 Km 94 · Rota SP-312 · Itu/SP",
+   "imagem": "data/img/18124363856053717.jpg",
+   "permalink": "https://www.instagram.com/p/DhV68CHxBCx/",
+   "publicado": "2026-12-24T19:10:15+0000"
+  },
   {
    "id": "18012470832007903",
    "categoria": "musica",
@@ -385,17 +390,6 @@
    "imagem": "data/img/18185523865386794.jpg",
    "permalink": "https://www.instagram.com/reel/DfvLgHzSElY/",
    "publicado": "2026-11-14T21:38:02+0000"
-  },
-  {
-   "id": "17913878502589318",
-   "categoria": "novidades",
-   "data_evento": null,
-   "horario": null,
-   "titulo": "⭐⭐⭐⭐⭐",
-   "legenda": "⭐⭐⭐⭐⭐ \n\nCurtiu o seu dia na estrada? Conta pra gente no Google!\nSua avaliação ajuda mais gente a descobrir o Bosque, e a gente a melhorar a cada fim de semana. Leva 1 minutinho 🤠✌🏻\n\n👉 Aponte a câmera pro QR code do post\n\n👉 ou acesse bosqueestradaparque.com.br/avaliar \n\nObrigado por pegar a estrada com a gente! 🌲\n\n📍 Km 94 · Rota SP-312 · Itu",
-   "imagem": "data/img/17913878502589318.jpg",
-   "permalink": "https://www.instagram.com/p/Dfp9em2STWV/",
-   "publicado": "2026-11-12T20:55:18+0000"
   }
  ]
 }

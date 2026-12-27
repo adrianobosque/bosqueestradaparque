@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:06:41.661093+00:00",
+ "updated": "2026-12-27T03:16:49.591221+00:00",
  "agenda": {
   "mes": "Janeiro",
   "cartaz": "data/img/18000228677840890.jpg",
@@ -67,8 +67,9 @@
   ]
  },
  "perfil": {
-  "seguidores": 44352,
-  "posts": 654
+  "seguidores": 44353,
+  "posts": 654,
+  "views": 7693863
  },
  "posts": [
   {

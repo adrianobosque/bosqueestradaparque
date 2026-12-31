@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:47:12.553787+00:00",
+ "updated": "2026-12-31T18:57:22.946886+00:00",
  "agenda": {
   "mes": "Janeiro",
   "cartaz": "data/img/18000228677840890.jpg",
@@ -68,10 +68,21 @@
  },
  "perfil": {
   "seguidores": 44283,
-  "posts": 654,
+  "posts": 655,
   "views": 7698658
  },
  "posts": [
+  {
+   "id": "17908317753375269",
+   "categoria": "novidades",
+   "data_evento": null,
+   "horario": null,
+   "titulo": "A tds o nosso muito obrigado 🫶🏻🙏🏻",
+   "legenda": "A tds o nosso muito obrigado 🫶🏻🙏🏻\n\nFeliz 2027 🍾🥂\n\nA gente se vê na estrada 🤠✌🏻",
+   "imagem": "data/img/17908317753375269.jpg",
+   "permalink": "https://www.instagram.com/reel/Dhn6ItmSpr6/",
+   "publicado": "2026-12-31T18:50:57+0000"
+  },
   {
    "id": "18124363856053717",
    "categoria": "musica",
@@ -379,17 +390,6 @@
    "imagem": "data/img/18182647819452494.jpg",
    "permalink": "https://www.instagram.com/reel/Dfx3cTXPVVb/",
    "publicado": "2026-11-15T22:40:27+0000"
-  },
-  {
-   "id": "18185523865386794",
-   "categoria": "novidades",
-   "data_evento": null,
-   "horario": null,
-   "titulo": "Hotel California ao som de anibelleoficial no nosso almoco de sabado!! 🤠✌🏻🎻🎙️🎸",
-   "legenda": "Hotel California ao som de anibelleoficial no nosso almoco de sabado!! 🤠✌🏻🎻🎙️🎸",
-   "imagem": "data/img/18185523865386794.jpg",
-   "permalink": "https://www.instagram.com/reel/DfvLgHzSElY/",
-   "publicado": "2026-11-14T21:38:02+0000"
   }
  ]
 }

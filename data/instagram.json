@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:38:24.670356+00:00",
+ "updated": "2027-01-01T16:45:29.342311+00:00",
  "agenda": {
   "mes": "Janeiro",
   "cartaz": "data/img/18000228677840890.jpg",
@@ -67,11 +67,22 @@
   ]
  },
  "perfil": {
-  "seguidores": 44272,
-  "posts": 655,
+  "seguidores": 44273,
+  "posts": 656,
   "views": 7700216
  },
  "posts": [
+  {
+   "id": "18072599123790351",
+   "categoria": "musica",
+   "data_evento": "09/01",
+   "horario": "12h30",
+   "titulo": "Feliz 2027, estrada! 🎆",
+   "legenda": "Feliz 2027, estrada! 🎆\n\nQue o novo ano venha com estrada boa, mesa cheia, música ao vivo e muitos quilômetros felizes ao lado de quem você ama.\n\nObrigado por cada visita em 2026. A temporada 2027 do Bosque começa já já:\n\n🗓 Sáb 09/01 · Gu Salvator · show 12h30\n🗓 Dom 10/01 · Rafa LeBeats · show 13h\n\nSem reserva · pet friendly · sem couvert. Te esperamos no km 94! 🌲\n\n📍 Km 94 · Rota SP-312 · Itu/SP",
+   "imagem": "data/img/18072599123790351.jpg",
+   "permalink": "https://www.instagram.com/p/DhqDB7iSIej/",
+   "publicado": "2027-01-01T14:45:52+0000"
+  },
   {
    "id": "17908317753375269",
    "categoria": "novidades",
@@ -379,17 +390,6 @@
    "imagem": "data/img/18134884681741838.jpg",
    "permalink": "https://www.instagram.com/p/DfyY79EjaoH/",
    "publicado": "2026-11-16T03:27:50+0000"
-  },
-  {
-   "id": "18182647819452494",
-   "categoria": "novidades",
-   "data_evento": null,
-   "horario": null,
-   "titulo": "Sempre fantástica performance do rafaellebeats animando nosso almoço de domingo 🤠🙏🏻🎙️🎸",
-   "legenda": "Sempre fantástica performance do rafaellebeats animando nosso almoço de domingo 🤠🙏🏻🎙️🎸",
-   "imagem": "data/img/18182647819452494.jpg",
-   "permalink": "https://www.instagram.com/reel/Dfx3cTXPVVb/",
-   "publicado": "2026-11-15T22:40:27+0000"
   }
  ]
 }
